@@ -1,0 +1,288 @@
+{
+  "observations": [
+    {
+      "device": "duct-public",
+      "sequence": 1,
+      "referenceAt": 0,
+      "receivedAt": 1,
+      "boot": 1,
+      "tick": 65533,
+      "channel": "pressure",
+      "values": [
+        8,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "device": "u11",
+      "sequence": 1,
+      "referenceAt": 4,
+      "receivedAt": 5,
+      "boot": 1,
+      "tick": 65527,
+      "channel": "capture",
+      "values": [
+        236,
+        662,
+        1,
+        13
+      ]
+    },
+    {
+      "device": "fan",
+      "sequence": 1,
+      "referenceAt": 11,
+      "receivedAt": 12,
+      "boot": 1,
+      "tick": 13,
+      "channel": "setting",
+      "values": [
+        3,
+        1,
+        2,
+        18
+      ]
+    },
+    {
+      "device": "duct-public",
+      "sequence": 2,
+      "referenceAt": 15,
+      "receivedAt": 17,
+      "boot": 1,
+      "tick": 12,
+      "channel": "pressure",
+      "values": [
+        -9,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "device": "u11",
+      "sequence": 2,
+      "referenceAt": 18,
+      "receivedAt": 20,
+      "boot": 1,
+      "tick": 5,
+      "channel": "capture",
+      "values": [
+        234,
+        644,
+        1,
+        -14
+      ]
+    },
+    {
+      "device": "u13",
+      "sequence": 1,
+      "referenceAt": 20,
+      "receivedAt": 21,
+      "boot": 1,
+      "tick": 12,
+      "channel": "summary",
+      "values": [
+        -17,
+        6,
+        5,
+        31
+      ]
+    },
+    {
+      "device": "u12",
+      "sequence": 1,
+      "referenceAt": 21,
+      "receivedAt": 22,
+      "boot": 1,
+      "tick": 28,
+      "channel": "summary",
+      "values": [
+        -16,
+        3,
+        4,
+        31
+      ]
+    },
+    {
+      "device": "fan",
+      "sequence": 2,
+      "referenceAt": 25,
+      "receivedAt": 27,
+      "boot": 1,
+      "tick": 27,
+      "channel": "setting",
+      "values": [
+        3,
+        2,
+        2,
+        18
+      ]
+    },
+    {
+      "device": "u11",
+      "sequence": 3,
+      "referenceAt": 29,
+      "receivedAt": 29,
+      "boot": 1,
+      "tick": 16,
+      "channel": "capture",
+      "values": [
+        234,
+        637,
+        1,
+        -16
+      ]
+    },
+    {
+      "device": "duct-public",
+      "sequence": 3,
+      "referenceAt": 34,
+      "receivedAt": 34,
+      "boot": 1,
+      "tick": 31,
+      "channel": "pressure",
+      "values": [
+        -3,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "device": "u14",
+      "sequence": 1,
+      "referenceAt": 39,
+      "receivedAt": 40,
+      "boot": 1,
+      "tick": 51,
+      "channel": "summary",
+      "values": [
+        -12,
+        3,
+        6,
+        32
+      ]
+    },
+    {
+      "device": "u15",
+      "sequence": 1,
+      "referenceAt": 41,
+      "receivedAt": 42,
+      "boot": 1,
+      "tick": 58,
+      "channel": "summary",
+      "values": [
+        -9,
+        2,
+        4,
+        32
+      ]
+    },
+    {
+      "device": "u13",
+      "sequence": 2,
+      "referenceAt": 43,
+      "receivedAt": 45,
+      "boot": 1,
+      "tick": 35,
+      "channel": "summary",
+      "values": [
+        -14,
+        7,
+        4,
+        32
+      ]
+    },
+    {
+      "device": "u11",
+      "sequence": 1,
+      "referenceAt": 4,
+      "receivedAt": 52,
+      "boot": 1,
+      "tick": 65527,
+      "channel": "capture",
+      "values": [
+        236,
+        662,
+        1,
+        13
+      ],
+      "relay": "standby"
+    }
+  ],
+  "requests": [
+    {
+      "id": "trial-a",
+      "at": 6,
+      "branches": [
+        "a"
+      ],
+      "allowed": [
+        [
+          "u11",
+          "raw"
+        ],
+        [
+          "u12",
+          "aggregate"
+        ],
+        [
+          "u13",
+          "aggregate"
+        ]
+      ],
+      "deadline": 40
+    },
+    {
+      "id": "trial-b",
+      "at": 19,
+      "branches": [
+        "b"
+      ],
+      "allowed": [
+        [
+          "u13",
+          "aggregate"
+        ],
+        [
+          "u14",
+          "aggregate"
+        ],
+        [
+          "u15",
+          "aggregate"
+        ]
+      ],
+      "deadline": 54
+    },
+    {
+      "id": "reported-ab",
+      "at": 23,
+      "branches": [
+        "a",
+        "b"
+      ],
+      "window": [
+        13,
+        22
+      ],
+      "purpose": "maintenance"
+    },
+    {
+      "id": "revoke-u11",
+      "at": 24,
+      "participant": "u11",
+      "trial": "trial-a"
+    },
+    {
+      "id": "public-check",
+      "at": 31,
+      "branches": [
+        "c"
+      ],
+      "deadline": 58
+    }
+  ]
+}

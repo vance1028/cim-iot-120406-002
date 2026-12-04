@@ -1,0 +1,181 @@
+{
+  "devices": [
+    {
+      "id": "u11",
+      "wire": "legacy",
+      "channel": "capture",
+      "idle": [
+        231,
+        647,
+        1,
+        -16
+      ],
+      "fields": "温度十分度、湿度千分比、门磁、差压原码",
+      "writable": true,
+      "clockOffset": 65523,
+      "clockErrorSeconds": 2
+    },
+    {
+      "id": "u13",
+      "wire": "modern",
+      "channel": "summary",
+      "idle": [
+        -18,
+        8,
+        6,
+        0
+      ],
+      "fields": "前后湿度差、误差上下各同值、有效样本数、试调号",
+      "writable": true,
+      "clockOffset": 65528,
+      "clockErrorSeconds": 3
+    },
+    {
+      "id": "duct-public",
+      "wire": "modern",
+      "channel": "pressure",
+      "idle": [
+        -8,
+        4,
+        2,
+        1
+      ],
+      "fields": "差压 Pa、误差 Pa、实际风量档和阀向编号",
+      "writable": false,
+      "clockOffset": 65533,
+      "clockErrorSeconds": 2
+    },
+    {
+      "id": "fan",
+      "wire": "legacy",
+      "channel": "setting",
+      "idle": [
+        3,
+        1,
+        0,
+        18
+      ],
+      "fields": "试调档、阀向、保底档、试调秒数",
+      "writable": true,
+      "clockOffset": 2,
+      "clockErrorSeconds": 3
+    },
+    {
+      "id": "u12",
+      "wire": "modern",
+      "channel": "summary",
+      "idle": [
+        -16,
+        3,
+        4,
+        31
+      ],
+      "fields": "湿度差、误差、有效样本数、试调号",
+      "writable": false,
+      "clockOffset": 7,
+      "clockErrorSeconds": 2
+    },
+    {
+      "id": "u14",
+      "wire": "modern",
+      "channel": "summary",
+      "idle": [
+        -11,
+        4,
+        7,
+        32
+      ],
+      "fields": "湿度差、误差、有效样本数、试调号",
+      "writable": false,
+      "clockOffset": 12,
+      "clockErrorSeconds": 3
+    },
+    {
+      "id": "u15",
+      "wire": "modern",
+      "channel": "summary",
+      "idle": [
+        -9,
+        2,
+        4,
+        32
+      ],
+      "fields": "湿度差、误差、有效样本数、试调号",
+      "writable": false,
+      "clockOffset": 17,
+      "clockErrorSeconds": 2
+    }
+  ],
+  "branches": {
+    "a": [
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "b": [
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "c": [
+      "u16",
+      "u17",
+      "u18"
+    ]
+  },
+  "publicProbe": "duct-public",
+  "sharedBranch": "a+b",
+  "propagationSeconds": {
+    "a": [
+      3,
+      6
+    ],
+    "b": [
+      6,
+      9
+    ],
+    "c": [
+      2,
+      4
+    ]
+  },
+  "normalFanLevel": 2,
+  "trialLevels": [
+    3,
+    4
+  ],
+  "maxTrialSeconds": 18,
+  "participantWindows": {
+    "u11": [
+      5,
+      24
+    ],
+    "u12": [
+      4,
+      36
+    ],
+    "u13": [
+      6,
+      45
+    ],
+    "u14": [
+      17,
+      55
+    ],
+    "u15": [
+      16,
+      57
+    ]
+  },
+  "publicProof": {
+    "minimumParticipants": 3,
+    "queriesPerShift": 4
+  },
+  "adjustment": {
+    "fanResponseSeconds": [
+      2,
+      5
+    ],
+    "rawRetentionSeconds": 60
+  }
+}
