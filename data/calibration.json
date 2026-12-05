@@ -1,0 +1,54 @@
+{
+  "comment": "本地诊断服务的方向与换算校准。合成班次可由配对观测反推：u11 差压原码 +13 与 duct-public +8Pa 同期、-14 与 -9Pa 同期（滞后约一个传播区间），线性拟合 Pa≈原码*5/8，方向符号与阀向 1 的基线同向。",
+  "pressureRaw": {
+    "u11": {
+      "channel": "capture",
+      "rawFieldIndex": 3,
+      "unit": "Pa",
+      "scalePaPerRaw": 0.625,
+      "offsetPa": 0,
+      "directionSign": 1,
+      "calibrationTolerancePa": 1.0,
+      "derivation": "shift.json 配对：raw=13 -> 8Pa；raw=-14 -> -9Pa"
+    }
+  },
+  "pressurePublic": {
+    "duct-public": {
+      "channel": "pressure",
+      "paFieldIndex": 0,
+      "errorFieldIndex": 1,
+      "levelFieldIndex": 2,
+      "valveFieldIndex": 3,
+      "directionSign": 1,
+      "baselinePa": 8,
+      "baselineErrorPa": 2,
+      "baselineLevel": 2,
+      "baselineValve": 1
+    }
+  },
+  "valveDirectionByBranch": {
+    "a": 1,
+    "b": 2,
+    "c": 3
+  },
+  "valveDirectionNote": "阀向编号与支管的对应由班次中试调请求目标与 fan 实际写入向量、duct-public 回读阀向的时序配对确定：trial-a->阀向1，trial-b->阀向2；c 尚未出现命令。",
+  "door": {
+    "closedValue": 1,
+    "openValue": 0
+  },
+  "humidity": {
+    "unit": "permille",
+    "deltaConvention": "afterMinusBefore",
+    "summaryFields": { "delta": 0, "error": 1, "validSamples": 2, "trialNo": 3 }
+  },
+  "rawAccess": {
+    "u11": {
+      "designatedTechnician": "tech-wei",
+      "note": "旧款户内盒仅在同意有效期内保存原始片段，且只供指定技师按工单读取"
+    }
+  },
+  "clock": {
+    "wrap": 65536,
+    "note": "tick 为设备本机秒计数（uint16 回绕）；referenceAt 是工程独立时钟对照秒；tick ≡ referenceAt + clockOffset (mod 65536)，clockErrorSeconds 为残差不确定度"
+  }
+}

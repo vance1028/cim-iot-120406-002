@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "device": "node bench/device.mjs",
+    "serve": "node src/server.mjs",
+    "start": "node src/server.mjs",
+    "integrate": "node scripts/integrate.mjs",
     "test": "node --test"
   },
   "engines": {

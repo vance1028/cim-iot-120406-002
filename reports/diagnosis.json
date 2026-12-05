@@ -1,0 +1,1356 @@
+{
+  "generatedAt": 320,
+  "shiftId": "day-shift",
+  "trials": [
+    {
+      "id": "trial-a",
+      "kind": "trial",
+      "source": "shift",
+      "status": "recorded",
+      "requestedAt": 6,
+      "branches": [
+        "a"
+      ],
+      "deadline": 40,
+      "command": {
+        "level": 3,
+        "valve": 1,
+        "baseline": 2,
+        "seconds": 18
+      },
+      "sentAt": 6,
+      "apply": {
+        "at": 11,
+        "uncertainty": 0,
+        "basis": "fan-execution-observation",
+        "evidenceKey": "fan#1",
+        "delayAfterSend": 5,
+        "clockTick": 13,
+        "clockOffset": 2
+      },
+      "activeWindow": {
+        "start": 11,
+        "end": 29,
+        "outerStart": 11,
+        "outerEnd": 29
+      },
+      "alignmentWindows": {
+        "a": {
+          "lo": 14,
+          "hi": 35,
+          "propagation": [
+            3,
+            6
+          ]
+        }
+      },
+      "deviceTrialNo": 31,
+      "allowed": [
+        {
+          "device": "u11",
+          "scope": "raw"
+        },
+        {
+          "device": "u12",
+          "scope": "aggregate"
+        },
+        {
+          "device": "u13",
+          "scope": "aggregate"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "trial-b",
+      "kind": "trial",
+      "source": "shift",
+      "status": "recorded",
+      "requestedAt": 19,
+      "branches": [
+        "b"
+      ],
+      "deadline": 54,
+      "command": {
+        "level": 3,
+        "valve": 2,
+        "baseline": 2,
+        "seconds": 18
+      },
+      "sentAt": 19,
+      "apply": {
+        "at": 25,
+        "uncertainty": 0,
+        "basis": "fan-execution-observation",
+        "evidenceKey": "fan#2",
+        "delayAfterSend": 6,
+        "clockTick": 27,
+        "clockOffset": 2
+      },
+      "activeWindow": {
+        "start": 25,
+        "end": 43,
+        "outerStart": 25,
+        "outerEnd": 43
+      },
+      "alignmentWindows": {
+        "b": {
+          "lo": 31,
+          "hi": 52,
+          "propagation": [
+            6,
+            9
+          ]
+        }
+      },
+      "deviceTrialNo": 32,
+      "allowed": [
+        {
+          "device": "u13",
+          "scope": "aggregate"
+        },
+        {
+          "device": "u14",
+          "scope": "aggregate"
+        },
+        {
+          "device": "u15",
+          "scope": "aggregate"
+        }
+      ],
+      "warnings": [
+        "实际生效比发送晚 6s，超出标称响应区间 2,5；以风机执行记录为准（含本机时钟误差余量）"
+      ]
+    },
+    {
+      "id": "public-check",
+      "kind": "public-check",
+      "source": "shift",
+      "status": "planned-no-command-record",
+      "requestedAt": 31,
+      "branches": [
+        "c"
+      ],
+      "deadline": 58,
+      "command": null,
+      "sentAt": 31,
+      "apply": null,
+      "activeWindow": null,
+      "alignmentWindows": {},
+      "deviceTrialNo": null,
+      "allowed": [],
+      "warnings": [
+        "班次资料中没有对应的风机命令与公共测点回采，本轮仅为待办的公共核查"
+      ]
+    },
+    {
+      "id": "live-a",
+      "kind": "trial",
+      "source": "live",
+      "status": "issued",
+      "requestedAt": 300,
+      "branches": [
+        "a"
+      ],
+      "deadline": null,
+      "command": {
+        "level": 3,
+        "valve": 1,
+        "baseline": 2,
+        "seconds": 12
+      },
+      "sentAt": 300,
+      "apply": {
+        "at": 304,
+        "uncertainty": 0,
+        "basis": "fan-execution-observation",
+        "evidenceKey": "fan@boot2#2",
+        "delayAfterSend": 4,
+        "clockTick": 306,
+        "clockOffset": 2
+      },
+      "activeWindow": {
+        "start": 304,
+        "end": 316,
+        "outerStart": 304,
+        "outerEnd": 316
+      },
+      "alignmentWindows": {
+        "a": {
+          "lo": 307,
+          "hi": 322,
+          "propagation": [
+            3,
+            6
+          ]
+        }
+      },
+      "deviceTrialNo": 33,
+      "allowed": [],
+      "warnings": []
+    },
+    {
+      "id": "live-b",
+      "kind": "trial",
+      "source": "live",
+      "status": "issued",
+      "requestedAt": 320,
+      "branches": [
+        "b"
+      ],
+      "deadline": null,
+      "command": {
+        "level": 3,
+        "valve": 2,
+        "baseline": 2,
+        "seconds": 12
+      },
+      "sentAt": 320,
+      "apply": {
+        "at": 325,
+        "uncertainty": 0,
+        "basis": "fan-execution-observation",
+        "evidenceKey": "fan@boot2#4",
+        "delayAfterSend": 5,
+        "clockTick": 327,
+        "clockOffset": 2
+      },
+      "activeWindow": {
+        "start": 325,
+        "end": 337,
+        "outerStart": 325,
+        "outerEnd": 337
+      },
+      "alignmentWindows": {
+        "b": {
+          "lo": 331,
+          "hi": 346,
+          "propagation": [
+            6,
+            9
+          ]
+        }
+      },
+      "deviceTrialNo": 34,
+      "allowed": [],
+      "warnings": []
+    }
+  ],
+  "pressureFindings": [
+    {
+      "key": "duct-public#1",
+      "device": "duct-public",
+      "kind": "public-pressure",
+      "at": 0,
+      "receivedAt": 1,
+      "tick": 65533,
+      "actualLevel": 2,
+      "valve": 1,
+      "pa": 8,
+      "error": 2,
+      "interval": {
+        "lo": 6,
+        "hi": 10
+      },
+      "sign": "positive",
+      "baselineSign": "positive",
+      "grade": "consistent-baseline",
+      "alignedTrialId": null,
+      "alignedBranch": null,
+      "alignmentNote": "不在任何真实生效试调的传播窗口内",
+      "relay": false
+    },
+    {
+      "key": "u11#1",
+      "device": "u11",
+      "kind": "branch-raw-pressure",
+      "at": 4,
+      "receivedAt": 5,
+      "tick": 65527,
+      "rawCode": 13,
+      "calibratedPa": 8.13,
+      "pa": 8.13,
+      "error": 1,
+      "interval": {
+        "lo": 7.130000000000001,
+        "hi": 9.13
+      },
+      "sign": "positive",
+      "baselineSign": "positive",
+      "grade": "consistent-baseline",
+      "alignedTrialId": null,
+      "alignedBranch": "a",
+      "alignmentNote": "u11 差压原码经管段校准换算",
+      "consentState": {
+        "activeAtCollection": false
+      },
+      "door": 1,
+      "temperatureDeciC": 236,
+      "humidityPermille": 662,
+      "relay": true
+    },
+    {
+      "key": "duct-public#2",
+      "device": "duct-public",
+      "kind": "public-pressure",
+      "at": 15,
+      "receivedAt": 17,
+      "tick": 12,
+      "actualLevel": 3,
+      "valve": 1,
+      "pa": -9,
+      "error": 3,
+      "interval": {
+        "lo": -12,
+        "hi": -6
+      },
+      "sign": "negative",
+      "baselineSign": "positive",
+      "grade": "reversal-confirmed",
+      "alignedTrialId": "trial-a",
+      "alignedBranch": "a",
+      "alignmentNote": "实测风量档 3/阀向 1 vs 命令 3/1",
+      "relay": false
+    },
+    {
+      "key": "u11#2",
+      "device": "u11",
+      "kind": "branch-raw-pressure",
+      "at": 18,
+      "receivedAt": 20,
+      "tick": 5,
+      "rawCode": -14,
+      "calibratedPa": -8.75,
+      "pa": -8.75,
+      "error": 1,
+      "interval": {
+        "lo": -9.75,
+        "hi": -7.75
+      },
+      "sign": "negative",
+      "baselineSign": "positive",
+      "grade": "reversal-confirmed",
+      "alignedTrialId": "trial-a",
+      "alignedBranch": "a",
+      "alignmentNote": "时间落在 a 传播可比窗 [14, 35]",
+      "consentState": {
+        "grantId": "seed-trial-a-u11-raw",
+        "scope": "raw",
+        "trialId": "trial-a",
+        "activeAtCollection": true,
+        "revokedAt": 24,
+        "validTo": 24
+      },
+      "door": 1,
+      "temperatureDeciC": 234,
+      "humidityPermille": 644,
+      "relay": false
+    },
+    {
+      "key": "u11#3",
+      "device": "u11",
+      "kind": "branch-raw-pressure",
+      "at": 29,
+      "receivedAt": 29,
+      "tick": 16,
+      "rawCode": -16,
+      "calibratedPa": -10,
+      "pa": -10,
+      "error": 1,
+      "interval": {
+        "lo": -11,
+        "hi": -9
+      },
+      "sign": "negative",
+      "baselineSign": "positive",
+      "grade": "reversal-confirmed",
+      "alignedTrialId": "trial-a",
+      "alignedBranch": "a",
+      "alignmentNote": "时间落在 a 传播可比窗 [14, 35]",
+      "consentState": {
+        "activeAtCollection": false
+      },
+      "door": 1,
+      "temperatureDeciC": 234,
+      "humidityPermille": 637,
+      "relay": false
+    },
+    {
+      "key": "duct-public#3",
+      "device": "duct-public",
+      "kind": "public-pressure",
+      "at": 34,
+      "receivedAt": 34,
+      "tick": 31,
+      "actualLevel": 3,
+      "valve": 2,
+      "pa": -3,
+      "error": 4,
+      "interval": {
+        "lo": -7,
+        "hi": 1
+      },
+      "sign": "cross-zero",
+      "baselineSign": "positive",
+      "grade": "anomaly-inconclusive",
+      "alignedTrialId": "trial-b",
+      "alignedBranch": "b",
+      "alignmentNote": "实测风量档 3/阀向 2 vs 命令 3/2",
+      "relay": false
+    },
+    {
+      "key": "u11@boot2#1",
+      "device": "u11",
+      "kind": "branch-raw-pressure",
+      "at": 297,
+      "receivedAt": 298,
+      "tick": 284,
+      "rawCode": 12,
+      "calibratedPa": 7.5,
+      "pa": 7.5,
+      "error": 1,
+      "interval": {
+        "lo": 6.5,
+        "hi": 8.5
+      },
+      "sign": "positive",
+      "baselineSign": "positive",
+      "grade": "consistent-baseline",
+      "alignedTrialId": null,
+      "alignedBranch": "a",
+      "alignmentNote": "u11 差压原码经管段校准换算",
+      "consentState": {
+        "grantId": "consent-live-u11-raw",
+        "scope": "raw",
+        "trialId": "live-a",
+        "activeAtCollection": true,
+        "revokedAt": null,
+        "validTo": 345
+      },
+      "door": 1,
+      "temperatureDeciC": 235,
+      "humidityPermille": 650,
+      "relay": false
+    },
+    {
+      "key": "duct-public@boot2#1",
+      "device": "duct-public",
+      "kind": "public-pressure",
+      "at": 308,
+      "receivedAt": 309,
+      "tick": 305,
+      "actualLevel": 3,
+      "valve": 1,
+      "pa": -11,
+      "error": 2,
+      "interval": {
+        "lo": -13,
+        "hi": -9
+      },
+      "sign": "negative",
+      "baselineSign": "positive",
+      "grade": "reversal-confirmed",
+      "alignedTrialId": "live-a",
+      "alignedBranch": "a",
+      "alignmentNote": "实测风量档 3/阀向 1 vs 命令 3/1",
+      "relay": false
+    },
+    {
+      "key": "u11@boot2#2",
+      "device": "u11",
+      "kind": "branch-raw-pressure",
+      "at": 310,
+      "receivedAt": 311,
+      "tick": 297,
+      "rawCode": -16,
+      "calibratedPa": -10,
+      "pa": -10,
+      "error": 1,
+      "interval": {
+        "lo": -11,
+        "hi": -9
+      },
+      "sign": "negative",
+      "baselineSign": "positive",
+      "grade": "reversal-confirmed",
+      "alignedTrialId": "live-a",
+      "alignedBranch": "a",
+      "alignmentNote": "时间落在 a 传播可比窗 [307, 322]",
+      "consentState": {
+        "grantId": "consent-live-u11-raw",
+        "scope": "raw",
+        "trialId": "live-a",
+        "activeAtCollection": true,
+        "revokedAt": null,
+        "validTo": 345
+      },
+      "door": 1,
+      "temperatureDeciC": 233,
+      "humidityPermille": 630,
+      "relay": false
+    },
+    {
+      "key": "u11@boot2#3",
+      "device": "u11",
+      "kind": "branch-raw-pressure",
+      "at": 318,
+      "receivedAt": 330,
+      "tick": 305,
+      "rawCode": -15,
+      "calibratedPa": -9.37,
+      "pa": -9.37,
+      "error": 1,
+      "interval": {
+        "lo": -10.37,
+        "hi": -8.37
+      },
+      "sign": "negative",
+      "baselineSign": "positive",
+      "grade": "reversal-confirmed",
+      "alignedTrialId": "live-a",
+      "alignedBranch": "a",
+      "alignmentNote": "时间落在 a 传播可比窗 [307, 322]",
+      "consentState": {
+        "grantId": "consent-live-u11-raw",
+        "scope": "raw",
+        "trialId": "live-a",
+        "activeAtCollection": true,
+        "revokedAt": null,
+        "validTo": 345
+      },
+      "door": 1,
+      "temperatureDeciC": 233,
+      "humidityPermille": 628,
+      "relay": false
+    },
+    {
+      "key": "duct-public@boot2#2",
+      "device": "duct-public",
+      "kind": "public-pressure",
+      "at": 334,
+      "receivedAt": 335,
+      "tick": 331,
+      "actualLevel": 3,
+      "valve": 2,
+      "pa": -10,
+      "error": 2,
+      "interval": {
+        "lo": -12,
+        "hi": -8
+      },
+      "sign": "negative",
+      "baselineSign": "positive",
+      "grade": "reversal-confirmed",
+      "alignedTrialId": "live-b",
+      "alignedBranch": "b",
+      "alignmentNote": "实测风量档 3/阀向 2 vs 命令 3/2",
+      "relay": false
+    }
+  ],
+  "summaries": [
+    {
+      "key": "u13#1",
+      "device": "u13",
+      "at": 20,
+      "receivedAt": 21,
+      "deltaPermille": -17,
+      "errorPermille": 6,
+      "interval": {
+        "lo": -23,
+        "hi": -11
+      },
+      "validSamples": 5,
+      "trialNo": 31,
+      "significant": true,
+      "attributedTrialId": "trial-a",
+      "branches": [
+        "a",
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "seed-trial-a-u13-aggregate",
+        "validTo": 45,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u12#1",
+      "device": "u12",
+      "at": 21,
+      "receivedAt": 22,
+      "deltaPermille": -16,
+      "errorPermille": 3,
+      "interval": {
+        "lo": -19,
+        "hi": -13
+      },
+      "validSamples": 4,
+      "trialNo": 31,
+      "significant": true,
+      "attributedTrialId": "trial-a",
+      "branches": [
+        "a"
+      ],
+      "aggregateConsent": {
+        "grantId": "seed-trial-a-u12-aggregate",
+        "validTo": 36,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u14#1",
+      "device": "u14",
+      "at": 39,
+      "receivedAt": 40,
+      "deltaPermille": -12,
+      "errorPermille": 3,
+      "interval": {
+        "lo": -15,
+        "hi": -9
+      },
+      "validSamples": 6,
+      "trialNo": 32,
+      "significant": true,
+      "attributedTrialId": "trial-b",
+      "branches": [
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "seed-trial-b-u14-aggregate",
+        "validTo": 55,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u15#1",
+      "device": "u15",
+      "at": 41,
+      "receivedAt": 42,
+      "deltaPermille": -9,
+      "errorPermille": 2,
+      "interval": {
+        "lo": -11,
+        "hi": -7
+      },
+      "validSamples": 4,
+      "trialNo": 32,
+      "significant": true,
+      "attributedTrialId": "trial-b",
+      "branches": [
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "seed-trial-b-u15-aggregate",
+        "validTo": 57,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u13#2",
+      "device": "u13",
+      "at": 43,
+      "receivedAt": 45,
+      "deltaPermille": -14,
+      "errorPermille": 7,
+      "interval": {
+        "lo": -21,
+        "hi": -7
+      },
+      "validSamples": 4,
+      "trialNo": 32,
+      "significant": true,
+      "attributedTrialId": "trial-b",
+      "branches": [
+        "a",
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "seed-trial-b-u13-aggregate",
+        "validTo": 45,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u12@boot2#1",
+      "device": "u12",
+      "at": 312,
+      "receivedAt": 313,
+      "deltaPermille": -14,
+      "errorPermille": 3,
+      "interval": {
+        "lo": -17,
+        "hi": -11
+      },
+      "validSamples": 5,
+      "trialNo": 33,
+      "significant": true,
+      "attributedTrialId": "live-a",
+      "branches": [
+        "a"
+      ],
+      "aggregateConsent": {
+        "grantId": "consent-live-u12-agg-a",
+        "validTo": 345,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u13@boot2#1",
+      "device": "u13",
+      "at": 314,
+      "receivedAt": 315,
+      "deltaPermille": -15,
+      "errorPermille": 5,
+      "interval": {
+        "lo": -20,
+        "hi": -10
+      },
+      "validSamples": 6,
+      "trialNo": 33,
+      "significant": true,
+      "attributedTrialId": "live-a",
+      "branches": [
+        "a",
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "consent-live-u13-agg-a",
+        "validTo": 345,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u13@boot2#2",
+      "device": "u13",
+      "at": 340,
+      "receivedAt": 341,
+      "deltaPermille": -15,
+      "errorPermille": 5,
+      "interval": {
+        "lo": -20,
+        "hi": -10
+      },
+      "validSamples": 6,
+      "trialNo": 34,
+      "significant": true,
+      "attributedTrialId": "live-b",
+      "branches": [
+        "a",
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "consent-live-u13-agg-b",
+        "validTo": 400,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u14@boot2#1",
+      "device": "u14",
+      "at": 342,
+      "receivedAt": 343,
+      "deltaPermille": -13,
+      "errorPermille": 3,
+      "interval": {
+        "lo": -16,
+        "hi": -10
+      },
+      "validSamples": 5,
+      "trialNo": 34,
+      "significant": true,
+      "attributedTrialId": "live-b",
+      "branches": [
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "consent-live-u14-agg-b",
+        "validTo": 400,
+        "revokedAt": null
+      }
+    },
+    {
+      "key": "u15@boot2#1",
+      "device": "u15",
+      "at": 344,
+      "receivedAt": 345,
+      "deltaPermille": -10,
+      "errorPermille": 2,
+      "interval": {
+        "lo": -12,
+        "hi": -8
+      },
+      "validSamples": 5,
+      "trialNo": 34,
+      "significant": true,
+      "attributedTrialId": "live-b",
+      "branches": [
+        "b"
+      ],
+      "aggregateConsent": {
+        "grantId": "consent-live-u15-agg-b",
+        "validTo": 400,
+        "revokedAt": null
+      }
+    }
+  ],
+  "branches": {
+    "a": {
+      "branch": "a",
+      "devices": [
+        "u11",
+        "u12",
+        "u13"
+      ],
+      "trials": [
+        "trial-a",
+        "live-a"
+      ],
+      "publicCorroboration": [
+        {
+          "key": "duct-public#1",
+          "at": 0,
+          "pa": 8,
+          "error": 2,
+          "interval": {
+            "lo": 6,
+            "hi": 10
+          },
+          "grade": "consistent-baseline",
+          "alignedTrialId": null,
+          "valve": 1
+        },
+        {
+          "key": "duct-public#2",
+          "at": 15,
+          "pa": -9,
+          "error": 3,
+          "interval": {
+            "lo": -12,
+            "hi": -6
+          },
+          "grade": "reversal-confirmed",
+          "alignedTrialId": "trial-a",
+          "valve": 1
+        },
+        {
+          "key": "duct-public@boot2#1",
+          "at": 308,
+          "pa": -11,
+          "error": 2,
+          "interval": {
+            "lo": -13,
+            "hi": -9
+          },
+          "grade": "reversal-confirmed",
+          "alignedTrialId": "live-a",
+          "valve": 1
+        }
+      ],
+      "branchPressureEvidence": [
+        {
+          "key": "u11#1",
+          "device": "u11",
+          "at": 4,
+          "calibratedPa": 8.13,
+          "rawCode": 13,
+          "interval": {
+            "lo": 7.130000000000001,
+            "hi": 9.13
+          },
+          "grade": "consistent-baseline",
+          "alignedTrialId": null,
+          "consent": {
+            "activeAtCollection": false
+          }
+        },
+        {
+          "key": "u11#2",
+          "device": "u11",
+          "at": 18,
+          "calibratedPa": -8.75,
+          "rawCode": -14,
+          "interval": {
+            "lo": -9.75,
+            "hi": -7.75
+          },
+          "grade": "reversal-confirmed",
+          "alignedTrialId": "trial-a",
+          "consent": {
+            "grantId": "seed-trial-a-u11-raw",
+            "scope": "raw",
+            "trialId": "trial-a",
+            "activeAtCollection": true,
+            "revokedAt": 24,
+            "validTo": 24
+          }
+        },
+        {
+          "key": "u11#3",
+          "device": "u11",
+          "at": 29,
+          "calibratedPa": -10,
+          "rawCode": -16,
+          "interval": {
+            "lo": -11,
+            "hi": -9
+          },
+          "grade": "reversal-confirmed",
+          "alignedTrialId": "trial-a",
+          "consent": {
+            "activeAtCollection": false
+          }
+        },
+        {
+          "key": "u11@boot2#1",
+          "device": "u11",
+          "at": 297,
+          "calibratedPa": 7.5,
+          "rawCode": 12,
+          "interval": {
+            "lo": 6.5,
+            "hi": 8.5
+          },
+          "grade": "consistent-baseline",
+          "alignedTrialId": null,
+          "consent": {
+            "grantId": "consent-live-u11-raw",
+            "scope": "raw",
+            "trialId": "live-a",
+            "activeAtCollection": true,
+            "revokedAt": null,
+            "validTo": 345
+          }
+        },
+        {
+          "key": "u11@boot2#2",
+          "device": "u11",
+          "at": 310,
+          "calibratedPa": -10,
+          "rawCode": -16,
+          "interval": {
+            "lo": -11,
+            "hi": -9
+          },
+          "grade": "reversal-confirmed",
+          "alignedTrialId": "live-a",
+          "consent": {
+            "grantId": "consent-live-u11-raw",
+            "scope": "raw",
+            "trialId": "live-a",
+            "activeAtCollection": true,
+            "revokedAt": null,
+            "validTo": 345
+          }
+        },
+        {
+          "key": "u11@boot2#3",
+          "device": "u11",
+          "at": 318,
+          "calibratedPa": -9.37,
+          "rawCode": -15,
+          "interval": {
+            "lo": -10.37,
+            "hi": -8.37
+          },
+          "grade": "reversal-confirmed",
+          "alignedTrialId": "live-a",
+          "consent": {
+            "grantId": "consent-live-u11-raw",
+            "scope": "raw",
+            "trialId": "live-a",
+            "activeAtCollection": true,
+            "revokedAt": null,
+            "validTo": 345
+          }
+        }
+      ],
+      "indoorSummaries": [
+        {
+          "key": "u13#1",
+          "device": "u13",
+          "deltaPermille": -17,
+          "errorPermille": 6,
+          "significant": true,
+          "trialNo": 31,
+          "attributedTrialId": "trial-a"
+        },
+        {
+          "key": "u12#1",
+          "device": "u12",
+          "deltaPermille": -16,
+          "errorPermille": 3,
+          "significant": true,
+          "trialNo": 31,
+          "attributedTrialId": "trial-a"
+        },
+        {
+          "key": "u12@boot2#1",
+          "device": "u12",
+          "deltaPermille": -14,
+          "errorPermille": 3,
+          "significant": true,
+          "trialNo": 33,
+          "attributedTrialId": "live-a"
+        },
+        {
+          "key": "u13@boot2#1",
+          "device": "u13",
+          "deltaPermille": -15,
+          "errorPermille": 5,
+          "significant": true,
+          "trialNo": 33,
+          "attributedTrialId": "live-a"
+        }
+      ],
+      "independentPublicProof": true,
+      "status": "localized-to-branch-point",
+      "rationale": [
+        "公共测点出现不跨零的反向压差，且本支管户内盒校准压力在传播时差后同向反向，可定位到公共段至本支管接入点",
+        "本支管授权汇总的前后湿度差显著（误差区间不跨零），说明户内端气流响应存在，但湿度差本身不能证明风管反转位置"
+      ]
+    },
+    "b": {
+      "branch": "b",
+      "devices": [
+        "u13",
+        "u14",
+        "u15"
+      ],
+      "trials": [
+        "trial-b",
+        "live-b"
+      ],
+      "publicCorroboration": [
+        {
+          "key": "duct-public#3",
+          "at": 34,
+          "pa": -3,
+          "error": 4,
+          "interval": {
+            "lo": -7,
+            "hi": 1
+          },
+          "grade": "anomaly-inconclusive",
+          "alignedTrialId": "trial-b",
+          "valve": 2
+        },
+        {
+          "key": "duct-public@boot2#2",
+          "at": 334,
+          "pa": -10,
+          "error": 2,
+          "interval": {
+            "lo": -12,
+            "hi": -8
+          },
+          "grade": "reversal-confirmed",
+          "alignedTrialId": "live-b",
+          "valve": 2
+        }
+      ],
+      "branchPressureEvidence": [],
+      "indoorSummaries": [
+        {
+          "key": "u14#1",
+          "device": "u14",
+          "deltaPermille": -12,
+          "errorPermille": 3,
+          "significant": true,
+          "trialNo": 32,
+          "attributedTrialId": "trial-b"
+        },
+        {
+          "key": "u15#1",
+          "device": "u15",
+          "deltaPermille": -9,
+          "errorPermille": 2,
+          "significant": true,
+          "trialNo": 32,
+          "attributedTrialId": "trial-b"
+        },
+        {
+          "key": "u13#2",
+          "device": "u13",
+          "deltaPermille": -14,
+          "errorPermille": 7,
+          "significant": true,
+          "trialNo": 32,
+          "attributedTrialId": "trial-b"
+        },
+        {
+          "key": "u13@boot2#2",
+          "device": "u13",
+          "deltaPermille": -15,
+          "errorPermille": 5,
+          "significant": true,
+          "trialNo": 34,
+          "attributedTrialId": "live-b"
+        },
+        {
+          "key": "u14@boot2#1",
+          "device": "u14",
+          "deltaPermille": -13,
+          "errorPermille": 3,
+          "significant": true,
+          "trialNo": 34,
+          "attributedTrialId": "live-b"
+        },
+        {
+          "key": "u15@boot2#1",
+          "device": "u15",
+          "deltaPermille": -10,
+          "errorPermille": 2,
+          "significant": true,
+          "trialNo": 34,
+          "attributedTrialId": "live-b"
+        }
+      ],
+      "independentPublicProof": true,
+      "status": "public-reversal-only",
+      "rationale": [
+        "公共测点在指向本支管的真实试调窗口内确认反向，但缺本支管端点压力佐证",
+        "本支管授权汇总的前后湿度差显著（误差区间不跨零），说明户内端气流响应存在，但湿度差本身不能证明风管反转位置"
+      ]
+    },
+    "c": {
+      "branch": "c",
+      "devices": [
+        "u16",
+        "u17",
+        "u18"
+      ],
+      "trials": [],
+      "publicCorroboration": [],
+      "branchPressureEvidence": [],
+      "indoorSummaries": [],
+      "independentPublicProof": false,
+      "status": "no-evidence",
+      "rationale": [
+        "没有对齐到本支管真实试调的公共/支管压力观测"
+      ]
+    }
+  },
+  "batchAudits": [
+    {
+      "batchId": "reported-ab",
+      "publishedAt": 23,
+      "window": [
+        13,
+        22
+      ],
+      "branches": [
+        "a",
+        "b"
+      ],
+      "availableRowsAtPublication": [
+        "duct-public#1",
+        "u11#1",
+        "fan#1",
+        "duct-public#2",
+        "u11#2",
+        "u13#1",
+        "u12#1"
+      ],
+      "consentSnapshot": {
+        "u11": [
+          {
+            "grantId": "seed-trial-a-u11-raw",
+            "scope": "raw",
+            "trialId": "trial-a",
+            "validFrom": 5,
+            "validTo": 24,
+            "revokedAt": 24,
+            "activeAtPublication": true
+          }
+        ],
+        "u12": [
+          {
+            "grantId": "seed-trial-a-u12-aggregate",
+            "scope": "aggregate",
+            "trialId": "trial-a",
+            "validFrom": 4,
+            "validTo": 36,
+            "revokedAt": null,
+            "activeAtPublication": true
+          }
+        ],
+        "u13": [
+          {
+            "grantId": "seed-trial-a-u13-aggregate",
+            "scope": "aggregate",
+            "trialId": "trial-a",
+            "validFrom": 6,
+            "validTo": 45,
+            "revokedAt": null,
+            "activeAtPublication": true
+          },
+          {
+            "grantId": "seed-trial-b-u13-aggregate",
+            "scope": "aggregate",
+            "trialId": "trial-b",
+            "validFrom": 6,
+            "validTo": 45,
+            "revokedAt": null,
+            "activeAtPublication": true
+          }
+        ],
+        "u14": [
+          {
+            "grantId": "seed-trial-b-u14-aggregate",
+            "scope": "aggregate",
+            "trialId": "trial-b",
+            "validFrom": 17,
+            "validTo": 55,
+            "revokedAt": null,
+            "activeAtPublication": true
+          }
+        ],
+        "u15": [
+          {
+            "grantId": "seed-trial-b-u15-aggregate",
+            "scope": "aggregate",
+            "trialId": "trial-b",
+            "validFrom": 16,
+            "validTo": 57,
+            "revokedAt": null,
+            "activeAtPublication": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "claimId": "reported-ab-D1",
+          "statement": "窗口 [13,22] 内，公共测点在实际生效的试调曲线下测得 -9±3Pa，区间 [-12,-6] 全负，相对基线 +8±2Pa 反向",
+          "evidenceKeys": [
+            "duct-public#2"
+          ],
+          "class": "public",
+          "verifies": true,
+          "atPublicationDisclosable": true,
+          "currentStatus": "still-supported-public-evidence"
+        },
+        {
+          "claimId": "reported-ab-D2",
+          "statement": "a 支管 u11 原始差压原码 -14 换算约 -8.75Pa，与公共测点反向一致，时差符合 a 传播区间",
+          "evidenceKeys": [
+            "u11#2"
+          ],
+          "class": "raw-technician",
+          "verifies": true,
+          "atPublicationDisclosable": true,
+          "consentAtPublication": {
+            "grantId": "seed-trial-a-u11-raw",
+            "reason": "LAWFULLY_COLLECTED_BEFORE_WITHDRAWAL_ORIGINAL_ORDER"
+          },
+          "currentStatus": "historical-judgment-raw-still-processable-for-original-order",
+          "revocationAfterPublication": true
+        },
+        {
+          "claimId": "reported-ab-D3",
+          "statement": "a 支新款盒（试调号 31）端上合成的前后湿度差均显著为负：u13 -17±6‰，u12 -16±3‰",
+          "evidenceKeys": [
+            "u13#1",
+            "u12#1"
+          ],
+          "class": "aggregate-workorder-only",
+          "verifies": true,
+          "atPublicationDisclosable": true,
+          "currentStatus": "segment-level-historical-finding-composition-guarded",
+          "note": "两户均为 aggregate 授权且组内仅 2 户，不满足最小 3 户的对外汇总条件；不得把两户数值拆成可反推的相邻组合对外查询"
+        }
+      ],
+      "survivingPublicClaims": [
+        "reported-ab-D1"
+      ],
+      "publicOnlyConclusions": [
+        "窗口 [13,22] 内，公共测点在实际生效的试调曲线下测得 -9±3Pa，区间 [-12,-6] 全负，相对基线 +8±2Pa 反向"
+      ]
+    }
+  ],
+  "verdict": {
+    "maintainableSegment": "联调复测已在阀向1与阀向2两条真实生效曲线上都取得不跨零的公共测点反向压差，并由两支管端点/汇总响应佐证：故障收敛到【风机出口至 a/b 分叉口的共用公共管段 + a/b 分叉阀组（阀向1/2，含防火风阀）及两支管首段接入点】。维修可按此范围开工，并在修后用同一流程复测。",
+    "historicalClaims": [
+      "历史班次中，公共管段测点在 trial-a 真实生效曲线（档3/阀向1，fan 执行观测 ref=11s）下测得 -9±3Pa，区间 [-12,-6] 全负，相对基线 +8±2Pa 确认反转；u11 原始差压经管段校准（原码×5/8）在传播时差后同向为负（约 -8.8Pa）。反转可定位到【a+b 共用公共段（duct-public 所在管段）至 a 支管 u11/u12/u13 接入点】。",
+      "public-check（c 支管）只有待办请求，班次内没有阀向3的风机命令、没有公共回采，且 u16/u17/u18 不在台架设备表：c 段本轮无证据，不能下结论。"
+    ],
+    "liveRecheck": {
+      "liveConfirmedA": true,
+      "liveConfirmedB": true,
+      "liveTrials": [
+        {
+          "id": "live-a",
+          "applyAt": 304,
+          "command": {
+            "level": 3,
+            "valve": 1,
+            "baseline": 2,
+            "seconds": 12
+          },
+          "deviceTrialNo": 33
+        },
+        {
+          "id": "live-b",
+          "applyAt": 325,
+          "command": {
+            "level": 3,
+            "valve": 2,
+            "baseline": 2,
+            "seconds": 12
+          },
+          "deviceTrialNo": 34
+        }
+      ]
+    },
+    "nextBatch": {
+      "target": "b",
+      "actions": [
+        "按单风机单曲线规则下发 b 向试调（阀向2、档3、秒数≤18、保底档2），以风机执行回包/执行观测确认实际生效时刻，不要用发送时刻代替",
+        "在实际生效 + b 传播区间 [6,9]s 内加密采集 duct-public 压力，要求误差区间不跨零方可确认 b 向反转",
+        "b 支管以不开门的 aggregate 方式组织 u13/u14/u15 至少 3 户新同意；查询走汇总护栏（k≥3、班次≤4 次、组合反推检测）",
+        "a 段若需把结论延伸为正式维修定位，须由 u11 重新提交 raw 同意并由指定技师 tech-wei 按新工单读取；已撤回轮次的旧片段不得复用",
+        "c 段需先接入 u16/u17/u18 台架或仅做公共测点阀向3核查，再安排试调"
+      ],
+      "respectConstraints": [
+        "收集延长不得超过住户同意结束时间（u13/u14/u15 窗口）与工单 deadline",
+        "试调结束后风机回到保底档 2 维持正常送风；试调秒数不超过 18",
+        "不必等待所有住户重连：公共段证据与已授权住户可先办下一次诊断，重连片段异步核验归属"
+      ]
+    },
+    "privacyLedger": {
+      "shiftId": "day-shift",
+      "budget": 4,
+      "answered": [
+        {
+          "queryId": "q-seed-b",
+          "at": 50,
+          "region": [
+            "b"
+          ],
+          "roundId": "trial-b",
+          "participantCount": 3
+        },
+        {
+          "queryId": "q-live-b",
+          "at": 346,
+          "region": [
+            "b"
+          ],
+          "roundId": "live-b",
+          "participantCount": 3
+        }
+      ],
+      "denied": [
+        {
+          "queryId": "q-seed-a",
+          "at": 23,
+          "reason": "GROUP_TOO_SMALL"
+        },
+        {
+          "queryId": "q-live-a",
+          "at": 316,
+          "reason": "GROUP_TOO_SMALL"
+        }
+      ]
+    }
+  }
+}
